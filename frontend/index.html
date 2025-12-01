@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FastAPI To-Do App</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h2 class="title">✨ FastAPI To-Do App</h2>
+
+        <div class="form">
+            <input id="title" placeholder="Enter task title..." />
+            <input id="description" placeholder="Enter description..." />
+            <button class="btn" onclick="createTodo()">Add Task</button>
+        </div>
+
+        <h3 class="subtitle">Your Tasks</h3>
+
+        <div id="todoList" class="todo-list"></div>
+    </div>
+
+    <!-- Edit Popup -->
+    <div id="editPopup" class="popup">
+        <div class="popup-content">
+            <h3>Edit Task</h3>
+            <input id="editTitle" />
+            <input id="editDescription" />
+            <button class="btn" onclick="saveEdit()">Save</button>
+            <button class="btn cancel" onclick="closePopup()">Cancel</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

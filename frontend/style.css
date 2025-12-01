@@ -1,0 +1,139 @@
+/* ------ GLOBAL ------ */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background: #f4f7fb;
+    color: #333;
+}
+
+.container {
+    width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* ------ HEADINGS ------ */
+.title {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 25px;
+    animation: fadeIn 1s;
+}
+
+.subtitle {
+    margin-top: 30px;
+    font-size: 20px;
+    color: #34495e;
+}
+
+/* ------ FORM ------ */
+.form {
+    display: flex;
+    gap: 10px;
+    animation: slideIn 0.8s;
+}
+
+input {
+    padding: 10px;
+    flex: 1;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #4CAF50;
+    box-shadow: 0 0 5px #4caf5044;
+    transform: scale(1.02);
+}
+
+/* ------ BUTTON ------ */
+.btn {
+    padding: 10px 15px;
+    background: #4CAF50;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #43a047;
+    transform: translateY(-2px);
+}
+
+/* Cancel button */
+.cancel {
+    background: #d9534f;
+}
+
+.cancel:hover {
+    background: #c9302c;
+}
+
+/* ------ TASK LIST ------ */
+.todo-list {
+    margin-top: 20px;
+}
+
+.todo-item {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    animation: fadeInUp 0.5s ease;
+    position: relative;
+    transition: 0.3s;
+}
+
+.todo-item:hover {
+    transform: scale(1.02);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* ------ POPUP ------ */
+.popup {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+    backdrop-filter: blur(3px);
+    animation: fadeIn 0.4s;
+}
+
+.popup-content {
+    background: #fff;
+    width: 350px;
+    padding: 25px;
+    margin: 120px auto;
+    border-radius: 12px;
+    animation: popUp 0.3s ease;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+/* ------ ANIMATIONS ------ */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideIn {
+    from { transform: translateY(-20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes popUp {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
